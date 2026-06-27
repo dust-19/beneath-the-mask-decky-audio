@@ -1,0 +1,10 @@
+{
+    "name": "Beneath the Mask",
+    "description": "The rain variant of \"Beneath the Mask\" from Persona 5",
+    "author": "dust-19",
+    "version": "v1.0",
+    "manifest_version": 2,
+    "music": true,
+    "ignore": [],
+    "mappings": {}
+}
